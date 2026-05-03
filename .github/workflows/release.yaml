@@ -5,6 +5,10 @@ on:
   push:
     tags:
       - '*'
+  release:
+    types:
+      - published
+
 
 permissions:
   contents: write
